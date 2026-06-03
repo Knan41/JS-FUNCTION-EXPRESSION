@@ -1,6 +1,6 @@
 let mebleg = prompt('mebleg daxil edin')
 
-function netice(qiymet){
+function netice(){
 
     if(mebleg > 200){
         let result = mebleg - (mebleg*0.2)
