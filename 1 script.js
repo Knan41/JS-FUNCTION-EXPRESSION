@@ -20,7 +20,7 @@ function point(check){
         return 'stip alacaqsinz'
     }else if( hesab >0 && hesab <80){
         return 'stip ala bilmiyeceysiz'
-    }else{return 'bali duzgun yazin'}
+    }else{return 'bali duzgun yazin'} 
 
 
 } alert(point(a, b))
